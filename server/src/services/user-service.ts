@@ -1,4 +1,5 @@
 import { UserInterface } from '../interfaces/user-interface';
+import { HttpError } from '../errors/http-error';
 import {
     createUserRepository,
     deleteUserRepository,
@@ -6,43 +7,39 @@ import {
     findUserByIdRepository,
     updateUserRepository,
 } from '../repositories/user-repository';
+import { rethrowServiceError } from '../utils/service-error';
 
 export const findAllUsersService = async () => {
     try {
-        const users = await findAllUsersRepository();
-        return users;
+        return await findAllUsersRepository();
     } catch (error) {
-        console.error(error);
-        throw new Error('Error retrieving all users.');
+        rethrowServiceError(error, 'Error retrieving all users.');
     }
 };
 
 export const findUserByIdService = async (userId: string) => {
     try {
-        if (!userId) {
-            throw new Error('User ID not provided.');
+        if (!userId.trim()) {
+            throw new HttpError(400, 'User ID not provided.');
         }
 
         const user = await findUserByIdRepository(userId);
 
         if (!user) {
-            throw new Error('User not found.');
+            throw new HttpError(404, 'User not found.');
         }
 
         return user;
     } catch (error) {
-        console.error(error);
-        throw new Error('Error retrieving user by ID.');
+        rethrowServiceError(error, 'Error retrieving user by ID.');
     }
 };
 
 export const createUserService = async (userData: UserInterface) => {
     try {
-        const createdUser = await createUserRepository(userData);
-
-        return createdUser;
+        return await createUserRepository(userData);
     } catch (error) {
-        console.error(error);
+        rethrowServiceError(error, 'Error creating user.');
     }
 };
 
@@ -54,12 +51,12 @@ export const updateUserService = async (
         const updatedUser = await updateUserRepository(userId, userData);
 
         if (!updatedUser) {
-            throw new Error('User not found.');
+            throw new HttpError(404, 'User not found.');
         }
 
         return updatedUser;
     } catch (error) {
-        console.error(error);
+        rethrowServiceError(error, 'Error updating user.');
     }
 };
 
@@ -68,12 +65,11 @@ export const deleteUserService = async (userId: string) => {
         const deletedUser = await deleteUserRepository(userId);
 
         if (!deletedUser) {
-            throw new Error('User not found.');
+            throw new HttpError(404, 'User not found.');
         }
 
         return deletedUser;
     } catch (error) {
-        console.error(error);
-        throw new Error('Error deleting user.');
+        rethrowServiceError(error, 'Error deleting user.');
     }
 };

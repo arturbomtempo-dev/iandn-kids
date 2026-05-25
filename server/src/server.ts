@@ -13,7 +13,6 @@ const app = express();
 app.use(express.json());
 connectDatabase();
 configureCORS(app);
-app.use(errorMiddleware);
 
 app.use('/', indexRouter);
 app.use('/users', userRouter);
@@ -26,5 +25,7 @@ app.use((req: Request, res: Response) => {
         message: 'Route not found.',
     });
 });
+
+app.use(errorMiddleware);
 
 export { app };

@@ -22,16 +22,15 @@ function findPostById(postId, processData) {
             Authorization: 'Bearer gPqH84KLJz5SjcP',
         },
     })
-        .then((response) => response.json())
-        .then((data) => {
-            if (
-                data.message ==
-                'The provided ID is not valid for displaying the post.'
-            ) {
+        .then(async (response) => {
+            const data = await response.json();
+
+            if (!response.ok) {
                 processData(null);
-            } else {
-                processData(data.Post);
+                return;
             }
+
+            processData(data.Post);
         })
         .catch((error) => {
             console.error(

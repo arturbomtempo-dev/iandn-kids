@@ -11,6 +11,6 @@ export const errorMiddleware = (
             error: 'JSON parsing error. Please check the format of your JSON.',
         });
     } else {
-        next();
+        next(err);
     }
 };

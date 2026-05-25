@@ -9,6 +9,7 @@ import {
 } from '../services/task-service';
 import { validateTaskData } from '../validators/task-validator';
 import { handleErrorResponse } from '../middlewares/response-middleware';
+import { requireObjectId } from '../utils/request-utils';
 
 export const findAllTasksController = async (req: Request, res: Response) => {
     try {
@@ -24,13 +25,7 @@ export const findAllTasksController = async (req: Request, res: Response) => {
 
 export const findTaskByIdController = async (req: Request, res: Response) => {
     try {
-        const taskId = req.params.id as string;
-
-        if (!taskId) {
-            throw new Error(
-                'The ID was not provided as a parameter for the query.'
-            );
-        }
+        const taskId = requireObjectId(req.params.id, 'id');
 
         const task = await findTaskByIdService(taskId);
 
@@ -61,14 +56,8 @@ export const createTaskController = async (req: Request, res: Response) => {
 
 export const updateTaskController = async (req: Request, res: Response) => {
     try {
-        const taskId = req.params.id as string;
+        const taskId = requireObjectId(req.params.id, 'id');
         const taskData = req.body as TaskInterface;
-
-        if (!taskId) {
-            throw new Error(
-                'The ID was not provided as a parameter for the query.'
-            );
-        }
 
         validateTaskData(taskData);
 
@@ -85,13 +74,7 @@ export const updateTaskController = async (req: Request, res: Response) => {
 
 export const deleteTaskController = async (req: Request, res: Response) => {
     try {
-        const taskId = req.params.id as string;
-
-        if (!taskId) {
-            throw new Error(
-                'The ID was not provided as a parameter for the query.'
-            );
-        }
+        const taskId = requireObjectId(req.params.id, 'id');
 
         await deleteTaskService(taskId);
 

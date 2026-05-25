@@ -22,16 +22,20 @@ function findTaskById(taskId, processData) {
             Authorization: 'Bearer gPqH84KLJz5SjcP',
         },
     })
-        .then((response) => response.json())
-        .then((data) => {
-            processData(data.Post);
+        .then(async (response) => {
+            const data = await response.json();
+
+            if (!response.ok) {
+                processData(null);
+                return;
+            }
+
+            processData(data.Task);
         })
         .catch((error) => {
-            console.error(
-                'Erro ao encontrar postagem cadastrada na API:',
-                error
-            );
-            displayMessage('Erro ao ler postagem.', 'danger');
+            console.error('Erro ao encontrar tarefa cadastrada na API:', error);
+            displayMessage('Erro ao ler tarefa.', 'danger');
+            processData(null);
         });
 }
 
