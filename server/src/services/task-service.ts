@@ -1,4 +1,5 @@
 import { TaskInterface } from '../interfaces/task-interface';
+import { HttpError } from '../errors/http-error';
 import {
     createTaskRepository,
     deleteTaskRepository,
@@ -6,43 +7,39 @@ import {
     findTaskByIdRepository,
     updateTaskRepository,
 } from '../repositories/task-repository';
+import { rethrowServiceError } from '../utils/service-error';
 
 export const findAllTasksService = async () => {
     try {
-        const tasks = await findAllTasksRepository();
-        return tasks;
+        return await findAllTasksRepository();
     } catch (error) {
-        console.error(error);
-        throw new Error('Error retrieving all tasks.');
+        rethrowServiceError(error, 'Error retrieving all tasks.');
     }
 };
 
 export const findTaskByIdService = async (taskId: string) => {
     try {
-        if (!taskId) {
-            throw new Error('Task ID not provided.');
+        if (!taskId.trim()) {
+            throw new HttpError(400, 'Task ID not provided.');
         }
 
         const task = await findTaskByIdRepository(taskId);
 
         if (!task) {
-            throw new Error('Task not found.');
+            throw new HttpError(404, 'Task not found.');
         }
 
         return task;
     } catch (error) {
-        console.error(error);
-        throw new Error('Error retrieving task by ID.');
+        rethrowServiceError(error, 'Error retrieving task by ID.');
     }
 };
 
 export const createTaskService = async (taskData: TaskInterface) => {
     try {
-        const createdTask = await createTaskRepository(taskData);
-
-        return createdTask;
+        return await createTaskRepository(taskData);
     } catch (error) {
-        console.error(error);
+        rethrowServiceError(error, 'Error creating task.');
     }
 };
 
@@ -54,12 +51,12 @@ export const updateTaskService = async (
         const updatedTask = await updateTaskRepository(taskId, taskData);
 
         if (!updatedTask) {
-            throw new Error('Task not found.');
+            throw new HttpError(404, 'Task not found.');
         }
 
         return updatedTask;
     } catch (error) {
-        console.error(error);
+        rethrowServiceError(error, 'Error updating task.');
     }
 };
 
@@ -68,12 +65,11 @@ export const deleteTaskService = async (taskId: string) => {
         const deletedTask = await deleteTaskRepository(taskId);
 
         if (!deletedTask) {
-            throw new Error('Task not found.');
+            throw new HttpError(404, 'Task not found.');
         }
 
         return deletedTask;
     } catch (error) {
-        console.error(error);
-        throw new Error('Error deleting task.');
+        rethrowServiceError(error, 'Error deleting task.');
     }
 };

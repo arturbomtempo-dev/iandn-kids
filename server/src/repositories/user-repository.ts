@@ -23,14 +23,17 @@ export const updateUserRepository = async (
     userId: string,
     userData: Partial<UserInterface>
 ): Promise<mongoose.Document | null> => {
-    const updatedUser = await User.findOneAndUpdate(
-        { _id: userId },
+    const updatedUser = await User.findByIdAndUpdate(
+        userId,
         { ...userData },
-        { rawResults: true }
+        {
+            new: true,
+            runValidators: true,
+        }
     );
 
     return updatedUser;
 };
 
 export const deleteUserRepository = (userId: string) =>
-    User.findOneAndDelete({ _id: userId }, { rawResult: true });
+    User.findByIdAndDelete(userId);

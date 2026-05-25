@@ -25,14 +25,17 @@ export const updatePostRepository = async (
     postId: string,
     postData: Partial<PostInterface>
 ): Promise<mongoose.Document | null> => {
-    const updatedPost = await Post.findOneAndUpdate(
-        { _id: postId },
+    const updatedPost = await Post.findByIdAndUpdate(
+        postId,
         { ...postData },
-        { rawResults: true }
+        {
+            new: true,
+            runValidators: true,
+        }
     );
 
     return updatedPost;
 };
 
 export const deletePostRepository = (postId: string) =>
-    Post.findOneAndDelete({ _id: postId }, { rawResults: true });
+    Post.findByIdAndDelete(postId);

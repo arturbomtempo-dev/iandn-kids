@@ -9,6 +9,7 @@ import {
 } from '../services/post-service';
 import { validatePostData } from '../validators/post-validator';
 import { handleErrorResponse } from '../middlewares/response-middleware';
+import { requireObjectId } from '../utils/request-utils';
 
 export const findAllPostsController = async (req: Request, res: Response) => {
     try {
@@ -24,13 +25,7 @@ export const findAllPostsController = async (req: Request, res: Response) => {
 
 export const findPostByIdController = async (req: Request, res: Response) => {
     try {
-        const postId = req.params.id as string;
-
-        if (!postId) {
-            throw new Error(
-                'The ID was not provided as a parameter for the query.'
-            );
-        }
+        const postId = requireObjectId(req.params.id, 'id');
 
         const post = await findPostByIdService(postId);
 
@@ -61,14 +56,8 @@ export const createPostController = async (req: Request, res: Response) => {
 
 export const updatePostController = async (req: Request, res: Response) => {
     try {
-        const postId = req.params.id as string;
+        const postId = requireObjectId(req.params.id, 'id');
         const postData = req.body as PostInterface;
-
-        if (!postId) {
-            throw new Error(
-                'The ID was not provided as a parameter for the query.'
-            );
-        }
 
         validatePostData(postData);
 
@@ -85,13 +74,7 @@ export const updatePostController = async (req: Request, res: Response) => {
 
 export const deletePostController = async (req: Request, res: Response) => {
     try {
-        const postId = req.params.id as string;
-
-        if (!postId) {
-            throw new Error(
-                'The ID was not provided as a parameter for the query.'
-            );
-        }
+        const postId = requireObjectId(req.params.id, 'id');
 
         await deletePostService(postId);
 

@@ -9,6 +9,7 @@ import {
 } from '../services/contact-service';
 import { validateContactData } from '../validators/contact-validator';
 import { handleErrorResponse } from '../middlewares/response-middleware';
+import { requireObjectId } from '../utils/request-utils';
 
 export const findAllContactsController = async (
     req: Request,
@@ -30,13 +31,7 @@ export const findContactByIdController = async (
     res: Response
 ) => {
     try {
-        const contactId = req.params.id as string;
-
-        if (!contactId) {
-            throw new Error(
-                'The ID was not provided as a parameter for the query.'
-            );
-        }
+        const contactId = requireObjectId(req.params.id, 'id');
 
         const contact = await findContactByIdService(contactId);
 
@@ -67,14 +62,8 @@ export const createContactController = async (req: Request, res: Response) => {
 
 export const updateContactController = async (req: Request, res: Response) => {
     try {
-        const contactId = req.params.id as string;
+        const contactId = requireObjectId(req.params.id, 'id');
         const contactData = req.body as ContactInterface;
-
-        if (!contactId) {
-            throw new Error(
-                'The ID was not provided as a parameter for the query.'
-            );
-        }
 
         validateContactData(contactData);
 
@@ -94,13 +83,7 @@ export const updateContactController = async (req: Request, res: Response) => {
 
 export const deleteContactController = async (req: Request, res: Response) => {
     try {
-        const contactId = req.params.id as string;
-
-        if (!contactId) {
-            throw new Error(
-                'The ID was not provided as a parameter for the query.'
-            );
-        }
+        const contactId = requireObjectId(req.params.id, 'id');
 
         await deleteContactService(contactId);
 

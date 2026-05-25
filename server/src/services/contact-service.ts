@@ -1,4 +1,5 @@
 import { ContactInterface } from '../interfaces/contact-interface';
+import { HttpError } from '../errors/http-error';
 import {
     createContactRepository,
     deleteContactRepository,
@@ -6,43 +7,39 @@ import {
     findContactByIdRepository,
     updateContactRepository,
 } from '../repositories/contact-repository';
+import { rethrowServiceError } from '../utils/service-error';
 
 export const findAllContactsService = async () => {
     try {
-        const contacts = await findAllContactsRepository();
-        return contacts;
+        return await findAllContactsRepository();
     } catch (error) {
-        console.error(error);
-        throw new Error('Error retrieving all contacts.');
+        rethrowServiceError(error, 'Error retrieving all contacts.');
     }
 };
 
 export const findContactByIdService = async (contactId: string) => {
     try {
-        if (!contactId) {
-            throw new Error('The contact ID was not provided.');
+        if (!contactId.trim()) {
+            throw new HttpError(400, 'The contact ID was not provided.');
         }
 
         const contact = await findContactByIdRepository(contactId);
 
         if (!contact) {
-            throw new Error('Contact not found.');
+            throw new HttpError(404, 'Contact not found.');
         }
 
         return contact;
     } catch (error) {
-        console.error(error);
-        throw new Error('Error retrieving contact by ID.');
+        rethrowServiceError(error, 'Error retrieving contact by ID.');
     }
 };
 
 export const createContactService = async (contactData: ContactInterface) => {
     try {
-        const createdContact = await createContactRepository(contactData);
-
-        return createdContact;
+        return await createContactRepository(contactData);
     } catch (error) {
-        console.error(error);
+        rethrowServiceError(error, 'Error creating contact.');
     }
 };
 
@@ -57,12 +54,12 @@ export const updateContactService = async (
         );
 
         if (!updatedContact) {
-            throw new Error('Contact not found.');
+            throw new HttpError(404, 'Contact not found.');
         }
 
         return updatedContact;
     } catch (error) {
-        console.error(error);
+        rethrowServiceError(error, 'Error updating contact.');
     }
 };
 
@@ -71,12 +68,11 @@ export const deleteContactService = async (contactId: string) => {
         const deletedContact = await deleteContactRepository(contactId);
 
         if (!deletedContact) {
-            throw new Error('Contact not found.');
+            throw new HttpError(404, 'Contact not found.');
         }
 
         return deletedContact;
     } catch (error) {
-        console.error(error);
-        throw new Error('Error deleting contact.');
+        rethrowServiceError(error, 'Error deleting contact.');
     }
 };

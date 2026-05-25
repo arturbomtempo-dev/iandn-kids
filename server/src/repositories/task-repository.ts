@@ -23,14 +23,17 @@ export const updateTaskRepository = async (
     taskId: string,
     taskData: Partial<TaskInterface>
 ): Promise<mongoose.Document | null> => {
-    const updatedTask = await Task.findOneAndUpdate(
-        { _id: taskId },
+    const updatedTask = await Task.findByIdAndUpdate(
+        taskId,
         { ...taskData },
-        { rawResults: true }
+        {
+            new: true,
+            runValidators: true,
+        }
     );
 
     return updatedTask;
 };
 
 export const deleteTaskRepository = (taskId: string) =>
-    Task.findOneAndDelete({ _id: taskId }, { rawResults: true });
+    Task.findByIdAndDelete(taskId);

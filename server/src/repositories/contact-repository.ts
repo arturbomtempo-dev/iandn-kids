@@ -22,14 +22,17 @@ export const updateContactRepository = async (
     contactId: string,
     contactData: Partial<ContactInterface>
 ): Promise<mongoose.Document | null> => {
-    const updatedContact = await Contact.findOneAndUpdate(
-        { _id: contactId },
+    const updatedContact = await Contact.findByIdAndUpdate(
+        contactId,
         { ...contactData },
-        { rawResults: true }
+        {
+            new: true,
+            runValidators: true,
+        }
     );
 
     return updatedContact;
 };
 
 export const deleteContactRepository = (contactId: string) =>
-    Contact.findOneAndDelete({ _id: contactId }, { rawResult: true });
+    Contact.findByIdAndDelete(contactId);

@@ -9,6 +9,7 @@ import {
 } from '../services/user-service';
 import { validateUserData } from '../validators/user-validator';
 import { handleErrorResponse } from '../middlewares/response-middleware';
+import { requireObjectId } from '../utils/request-utils';
 
 export const findAllUsersController = async (req: Request, res: Response) => {
     try {
@@ -24,13 +25,7 @@ export const findAllUsersController = async (req: Request, res: Response) => {
 
 export const findUserByIdController = async (req: Request, res: Response) => {
     try {
-        const userId = req.params.id as string;
-
-        if (!userId) {
-            throw new Error(
-                'The ID was not provided as a parameter for the query.'
-            );
-        }
+        const userId = requireObjectId(req.params.id, 'id');
 
         const user = await findUserByIdService(userId);
 
@@ -61,14 +56,8 @@ export const createUserController = async (req: Request, res: Response) => {
 
 export const updateUserController = async (req: Request, res: Response) => {
     try {
-        const userId = req.params.id as string;
+        const userId = requireObjectId(req.params.id, 'id');
         const userData = req.body as UserInterface;
-
-        if (!userId) {
-            throw new Error(
-                'The ID was not provided as a parameter for the query.'
-            );
-        }
 
         validateUserData(userData);
 
@@ -85,13 +74,7 @@ export const updateUserController = async (req: Request, res: Response) => {
 
 export const deleteUserController = async (req: Request, res: Response) => {
     try {
-        const userId = req.params.id as string;
-
-        if (!userId) {
-            throw new Error(
-                'The ID was not provided as a parameter for the query.'
-            );
-        }
+        const userId = requireObjectId(req.params.id, 'id');
 
         await deleteUserService(userId);
 
