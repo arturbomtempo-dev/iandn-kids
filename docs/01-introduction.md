@@ -44,7 +44,7 @@ Dessa forma, a dificuldade em encontrar recursos confiáveis que ajudem os pais 
 
 ## 1.2. Objetivos
 
-O principal foco deste projeto é desenvolver um software que solucione o problema enfrentado pelos pais em equilibrar o tempo de seus filhos entre telas e atividades recreativas, além de promover momentos de qualidade em família.
+O principal objetivo deste projeto é desenvolver uma plataforma web que ajude os pais a equilibrar o tempo de seus filhos entre telas e atividades recreativas, além de promover momentos de qualidade em família.
 
 A plataforma concentra seus esforços nas seguintes questões:
 
@@ -61,7 +61,7 @@ Uma plataforma centralizada pode contribuir para sanar essa dificuldade, fornece
 
 ## 1.4. Público-alvo
 
-Nosso público-alvo abrange uma ampla série de pessoas interessadas em promover o desenvolvimento saudável das crianças, incluindo pais, responsáveis, educadores, psicólogos e outros profissionais ligados à educação infantil. Identificamos diferentes perfis:
+O público-alvo abrange um amplo conjunto de pessoas interessadas em promover o desenvolvimento saudável das crianças, incluindo pais, responsáveis, educadores, psicólogos e outros profissionais ligados à educação infantil. Identificamos diferentes perfis:
 
 - **Pessoas preocupadas com o tempo de tela:** pais e responsáveis preocupados com o tempo excessivo que as crianças passam em frente às telas e que buscam soluções eficazes para limitar esse tempo.
 - **Pais ocupados:** famílias com agendas lotadas que enfrentam desafios para organizar atividades fora do ambiente digital e valorizam soluções apropriadas e de fácil acesso.

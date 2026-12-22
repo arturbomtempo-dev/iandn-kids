@@ -27,18 +27,20 @@ Os [requisitos funcionais](https://pt.wikipedia.org/wiki/Requisito_funcional) co
 | RF-006 | O sistema deve permitir a atualização dos dados das postagens criadas por um usuário cadastrado               | Média      |
 | RF-007 | O sistema deve permitir a exclusão das postagens criadas por um usuário cadastrado                            | Média      |
 | RF-008 | O sistema deve permitir a exibição de todas as postagens cadastradas                                          | Alta       |
-| RF-009 | O sistema deve permitir a filtragem das postagens cadastradas por nome                                        | Baixa      |
-| RF-010 | O sistema deve permitir contactar os desenvolvedores do projeto                                               | Baixa      |
+| RF-009 | O sistema deve permitir a filtragem das postagens cadastradas por palavra-chave                               | Baixa      |
+| RF-010 | O sistema deve permitir contatar os desenvolvedores do projeto                                                | Baixa      |
 | RF-011 | O sistema deve permitir que o usuário cadastrado monte a rotina do seu filho                                  | Alta       |
 | RF-012 | O sistema deve permitir a criação das tarefas da rotina pelo usuário cadastrado                               | Alta       |
 | RF-013 | O sistema deve permitir a atualização das tarefas da rotina criada pelo usuário cadastrado                    | Média      |
 | RF-014 | O sistema deve permitir a exclusão das tarefas da rotina criada pelo usuário cadastrado                       | Média      |
 | RF-015 | O sistema deve permitir a filtragem das tarefas da rotina pelo nome                                           | Baixa      |
-| RF-016 | O sistema deve permitir a visualização de informações sobre a empresa                                         | Baixa      |
+| RF-016 | O sistema deve permitir a visualização de informações sobre o projeto e a equipe                              | Baixa      |
 | RF-017 | O sistema deve permitir que o usuário navegue facilmente entre as telas através de um menu                    | Alta       |
 | RF-018 | O sistema deve permitir que os usuários autenticados acessem apenas suas informações cadastradas              | Média      |
 | RF-019 | O sistema deve fornecer um chatbot para auxiliar os usuários com dúvidas relacionadas à educação das crianças | Baixa      |
 | RF-020 | O sistema deve enviar notificações por e-mail aos usuários cadastrados quando uma nova postagem for criada    | Baixa      |
+
+> **Observação:** o RF-013 não foi implementado na versão entregue. As tarefas da rotina podem ser criadas, listadas, filtradas e excluídas, mas não editadas.
 
 ## 3.3. Requisitos Não Funcionais
 
@@ -49,8 +51,8 @@ Os [requisitos não funcionais](https://pt.wikipedia.org/wiki/Requisito_n%C3%A3o
 | RNF-001 | O sistema deve ser responsivo, adequando-se a diversos tamanhos de tela                                       | Alta       |
 | RNF-002 | O sistema deve ser compatível com diversos navegadores                                                        | Média      |
 | RNF-003 | O sistema deve ser acessível para diversos perfis de usuários, permitindo o acesso de pessoas com deficiência | Alta       |
-| RNF-004 | O sistema deve ter um SEO que facilite a busca da página na web                                               | Baixa      |
+| RNF-004 | O sistema deve ser otimizado para mecanismos de busca (SEO), facilitando que as páginas sejam encontradas     | Baixa      |
 | RNF-005 | O sistema deve manter uma boa consistência visual                                                             | Média      |
 | RNF-006 | O sistema deve possuir uma navegação de fácil acesso, aumentando a inclusão de diversas faixas etárias        | Alta       |
-| RNF-007 | O sistema deve ser otimizado, facilitando o carregamento da página                                            | Média      |
+| RNF-007 | O sistema deve ter páginas leves, com carregamento rápido                                                     | Média      |
 | RNF-008 | O sistema deve ser modular, com facilidade para manter e atualizar o código                                   | Alta       |

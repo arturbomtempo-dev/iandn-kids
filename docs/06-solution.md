@@ -14,15 +14,16 @@ O vídeo a seguir apresenta o problema tratado pela equipe e a proposta de solu�
 
 ### Funcionalidade 1: Cadastro de usuário
 
-Permite o cadastro, a alteração, a exclusão e o login de usuários no sistema.
+Permite o cadastro, o login, a alteração dos dados, a redefinição de senha e a exclusão de usuários no sistema.
 
 **Estrutura de dados:** [Usuários](#631-usuários)
 
 **Instruções de acesso:**
 
-1. Abra o site e vá para a tela de cadastro.
-2. Forneça as principais informações do usuário a ser cadastrado.
+1. Abra o site e clique em "Cadastro" no cabeçalho.
+2. Preencha nome, telefone, e-mail e senha.
 3. Em seguida, clique no botão "Cadastrar".
+4. Para entrar na plataforma, clique em "Login" no cabeçalho e informe o e-mail e a senha cadastrados.
 
 <p align="center">
   <img src="images/screenshots/sign-up.png" alt="Tela de cadastro" width="800">
@@ -34,7 +35,7 @@ Permite o cadastro, a alteração, a exclusão e o login de usuários no sistema
 
 ### Funcionalidade 2: Cadastro de postagens
 
-Permite o cadastro, a alteração, a exclusão e a listagem das postagens no sistema.
+Permite o cadastro, a alteração, a exclusão, a listagem e a busca das postagens no sistema.
 
 **Estrutura de dados:** [Postagens](#632-postagens)
 
@@ -43,7 +44,8 @@ Permite o cadastro, a alteração, a exclusão e a listagem das postagens no sis
 1. Abra o site e vá para a tela de login.
 2. Forneça o e-mail e a senha para efetuar o login.
 3. Em seguida, clique em "Criar postagem" no cabeçalho do site.
-4. Por fim, preencha o formulário com as principais informações da postagem e clique no botão para criar.
+4. Preencha o formulário com título, autor, link da imagem e texto da postagem e clique no botão para criar.
+5. Para editar ou excluir as próprias postagens, acesse "Gerenciar postagens" no cabeçalho.
 
 <p align="center">
   <img src="images/screenshots/posts.png" alt="Tela de postagens" width="800">
@@ -51,7 +53,7 @@ Permite o cadastro, a alteração, a exclusão e a listagem das postagens no sis
 
 ### Funcionalidade 3: Cadastro de tarefas
 
-Permite o cadastro, a alteração, a exclusão e a listagem das tarefas no cronograma semanal da família.
+Permite o cadastro, a exclusão, a listagem e a busca das tarefas no cronograma semanal da família.
 
 **Estrutura de dados:** [Tarefas](#633-tarefas)
 
@@ -61,7 +63,7 @@ Permite o cadastro, a alteração, a exclusão e a listagem das tarefas no crono
 2. Forneça o e-mail e a senha para efetuar o login.
 3. Em seguida, clique em "Rotina" no cabeçalho do site.
 4. Clique no botão "+" presente na parte inferior do cronograma para criar uma tarefa.
-5. Por fim, preencha o formulário com as principais informações da tarefa e clique no botão para criar.
+5. Por fim, preencha o formulário com o título, o dia da semana e o horário da tarefa e clique no botão para criar.
 
 <p align="center">
   <img src="images/screenshots/routine.png" alt="Tela de rotina" width="800">
@@ -76,8 +78,8 @@ Permite o envio de mensagens de contato para a equipe da I&N KIDS.
 **Instruções de acesso:**
 
 1. Abra o site e vá para a tela de contato.
-2. Preencha o formulário com as informações para receber o retorno e com o conteúdo da mensagem.
-3. Por fim, clique no botão para enviar a mensagem.
+2. Preencha o formulário com nome, e-mail e mensagem.
+3. Por fim, clique no botão para enviar a mensagem. Um e-mail de confirmação é enviado ao endereço informado.
 
 <p align="center">
   <img src="images/screenshots/contact.png" alt="Tela de contato" width="800">
@@ -85,7 +87,7 @@ Permite o envio de mensagens de contato para a equipe da I&N KIDS.
 
 ## 6.3. Estruturas de Dados
 
-As estruturas a seguir são armazenadas no MongoDB. Os exemplos usam dados fictícios.
+As estruturas a seguir são armazenadas no MongoDB. O campo `_id` é gerado automaticamente pelo banco, e o campo `userId` relaciona postagens e tarefas ao usuário que as criou. Os exemplos usam dados fictícios.
 
 ### 6.3.1. Usuários
 
@@ -145,7 +147,7 @@ Informações salvas quando um usuário entra em contato, para que a equipe poss
 
 ## 6.4. Módulos e APIs
 
-**Front end:**
+**Front-end:**
 
 - **Estilização:** [Bootstrap 5](https://getbootstrap.com/)
 - **Fontes:** [Google Fonts](https://fonts.google.com/)
@@ -155,7 +157,7 @@ Informações salvas quando um usuário entra em contato, para que a equipe poss
 - **Criptografia de senha:** [CryptoJS](https://cryptojs.gitbook.io/docs)
 - **Chatbot:** [Blip](https://www.blip.ai/)
 
-**Back end:**
+**Back-end:**
 
 - **Servidor e rotas:** [Node.js](https://nodejs.org/) com [Express](https://expressjs.com/) e [TypeScript](https://www.typescriptlang.org/)
 - **Banco de dados:** [MongoDB](https://www.mongodb.com/) com [Mongoose](https://mongoosejs.com/)

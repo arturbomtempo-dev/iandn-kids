@@ -2,7 +2,7 @@
 
 This directory holds the I&N Kids project documentation, organized in chapters: the problem and goals, the Design Thinking process, the requirements, the interface design, the team methodology and the delivered solution. The project overview and setup instructions are in the [main README](../README.md).
 
-> **Note:** the documents were written in Brazilian Portuguese as part of the Interdisciplinary Work 1 course of the Computer Science program at PUC Minas. The descriptions below are in English for convenience.
+> **Note:** the documents were written in Brazilian Portuguese as part of the Interdisciplinary Work I course of the Computer Science program at PUC Minas. The descriptions below are in English for convenience.
 
 ## Chapters
 
@@ -18,19 +18,19 @@ This directory holds the I&N Kids project documentation, organized in chapters: 
 
 ## Diagrams
 
-| Diagram                                               | Description                                                                                   |
-| ----------------------------------------------------- | --------------------------------------------------------------------------------------------- |
-| [`user-flow.png`](diagrams/user-flow.png)             | Screen flow of the website and the paths a user can take between pages.                       |
-| [`branching-model.png`](diagrams/branching-model.png) | Branching model used during development, with developer, `homologacao` and `master` branches. |
+| Diagram                                               | Description                                                                                               |
+| ----------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| [`user-flow.png`](diagrams/user-flow.png)             | Screen flow of the website and the paths a user can take between pages.                                   |
+| [`branching-model.png`](diagrams/branching-model.png) | Simplified branching model: features are developed in their own branches and merged into the main branch. |
 
 ## Images and Files
 
-| File                                                         | Description                                                                       |
-| ------------------------------------------------------------ | --------------------------------------------------------------------------------- |
-| [`images/screenshots/`](images/screenshots)                  | Screenshots of the sign up, login, posts, routine and contact pages.              |
-| [`images/persona.jpg`](images/persona.jpg)                   | Persona built from the interviews conducted by the team.                          |
-| [`images/github-projects.png`](images/github-projects.png)   | Kanban board used to manage the project tasks on GitHub Projects.                 |
-| [`design-thinking-process.pdf`](design-thinking-process.pdf) | Full Design Thinking process: CSD matrix, stakeholder map, personas and ideation. |
+| File                                                         | Description                                                                                                               |
+| ------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------- |
+| [`images/screenshots/`](images/screenshots)                  | Screenshots of the sign up, login, posts, routine and contact pages.                                                      |
+| [`images/persona.jpg`](images/persona.jpg)                   | Persona built from the interviews conducted by the team.                                                                  |
+| [`images/github-projects.png`](images/github-projects.png)   | Kanban board used to manage the project tasks on GitHub Projects.                                                         |
+| [`design-thinking-process.pdf`](design-thinking-process.pdf) | Full Design Thinking process: CSD matrix, stakeholder map, interview, persona, value proposition and idea prioritization. |
 
 ## License
 

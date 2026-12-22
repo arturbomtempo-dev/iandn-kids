@@ -2,44 +2,36 @@
 
 # 7. FAQ
 
-Este capítulo reúne perguntas e respostas comuns associadas ao projeto.
+Este capítulo reúne perguntas e respostas comuns sobre a plataforma.
 
-**Como vocês imaginam que o aplicativo poderia ser integrado à rotina diária das crianças e suas famílias?**
+**Quais são os principais recursos oferecidos pela I&N KIDS?**
 
-Imaginamos que o aplicativo possa ser integrado à rotina diária das crianças e suas famílias através de atividades divertidas e educativas que possam ser acessadas facilmente a qualquer momento. Isso pode incluir jogos interativos, histórias para ler juntos antes de dormir e lembretes para práticas saudáveis, como momentos de pausa para brincadeiras ao ar livre, por exemplo.
+A plataforma possui dois recursos principais: uma área de postagens, em que pais e profissionais ligados à educação infantil compartilham dicas de atividades lúdicas para substituir parte do tempo de tela, e uma rotina semanal, em que cada responsável organiza as tarefas e atividades da família por dia e horário.
 
-**Que tipo de atividades vocês acreditam que as crianças vão preferir?**
+**Como a plataforma pode ser integrada à rotina diária das famílias?**
 
-Acreditamos que as crianças vão preferir atividades coloridas, interativas e envolventes. Isso pode incluir jogos educativos, quebra-cabeças, desafios de memória e histórias interativas com personagens cativantes.
+Por meio da rotina semanal, o responsável distribui as atividades da família ao longo dos dias e horários, reservando momentos para brincadeiras ao ar livre e para o convívio em família. As postagens servem como fonte de ideias para preencher esses momentos.
 
-**Quantas atividades interativas vão fazer parte do site?**
+**Que tipo de atividades são sugeridas?**
 
-Planejamos incluir uma ampla variedade de atividades interativas no site, que podem variar de jogos educativos a histórias interativas, quizzes e vídeos educativos. Estamos trabalhando para garantir que haja atividades suficientes para manter as crianças engajadas e aprendendo.
+As postagens trazem atividades realizadas fora das telas, como brincadeiras ao ar livre, jogos em família, leitura e atividades com materiais caseiros. O conteúdo é produzido pelos próprios usuários, por isso cresce à medida que novas dicas são publicadas.
 
-**Existem diretrizes ou dicas disponíveis no site para promover um uso saudável da tecnologia?**
+**Preciso criar uma conta para usar a plataforma?**
 
-Sim, o site oferece diretrizes e dicas para promover um uso saudável da tecnologia entre as crianças. Isso inclui sugestões sobre limites de tempo de tela, atividades alternativas para brincar ao ar livre e estratégias para equilibrar o tempo online com outras atividades.
+As postagens podem ser consultadas por qualquer visitante. Para publicar postagens e montar a rotina da família, é necessário criar uma conta, informando nome, telefone, e-mail e senha.
 
-**O site oferece informações sobre os efeitos negativos do uso excessivo de dispositivos eletrônicos nas crianças?**
+**A plataforma oferece orientações para um uso saudável da tecnologia?**
 
-Sim, o site fornece informações sobre os efeitos negativos do uso excessivo de dispositivos eletrônicos nas crianças, destacando os impactos na saúde física, mental e emocional, e oferece sugestões sobre como mitigar esses efeitos.
+Sim. As postagens reúnem orientações e sugestões de atividades para equilibrar o tempo online com outras atividades, e o chatbot disponível nas páginas auxilia os usuários com dúvidas relacionadas à educação das crianças.
 
-**O site fornece suporte ou recursos adicionais para os pais lidarem com questões relacionadas ao uso excessivo de tecnologia por seus filhos?**
+**Como a plataforma trata os dados dos usuários?**
 
-Sim, o site oferece recursos adicionais para os pais lidarem com questões relacionadas ao uso excessivo de tecnologia por seus filhos, incluindo artigos informativos e links para organizações que oferecem suporte.
+A plataforma solicita apenas os dados necessários para o cadastro (nome, telefone e e-mail) e não armazena dados pessoais das crianças. As senhas são armazenadas como hash SHA-256, e cada usuário gerencia apenas as próprias postagens e a própria rotina. O usuário pode excluir a conta a qualquer momento pela página de perfil.
 
-**Como o site protege a privacidade das informações dos usuários e dos seus filhos?**
+**Há algum custo para usar a plataforma?**
 
-O site implementa medidas para proteger a privacidade das informações dos usuários e de seus filhos. Isso inclui a conformidade com regulamentações de proteção de dados, políticas claras de privacidade e o uso de tecnologias avançadas.
+Não. A I&N KIDS foi desenvolvida como projeto acadêmico e todos os recursos são gratuitos.
 
-**Há algum custo associado ao uso do site ou de seus recursos, como a assinatura de livros?**
+**Como entrar em contato com a equipe?**
 
-Não há custo para acessar o site ou seus recursos básicos. No entanto, pode haver custos associados a recursos premium ou assinaturas de conteúdo adicional, como livros digitais ou jogos exclusivos.
-
-**O site oferece suporte técnico ou atendimento para os pais que possam ter dúvidas ou problemas ao usar a plataforma?**
-
-Sim, o site oferece suporte técnico e atendimento para os pais que possam ter dúvidas ou problemas ao usar a plataforma. Isso inclui uma página de contato direto com o time da I&N KIDS e suporte via e-mail.
-
-**Quais são os recursos específicos oferecidos pelo site para alcançar esses objetivos?**
-
-No momento, o site possui dois recursos principais: uma aba com sugestões dadas por especialistas e profissionais ligados à educação infantil sobre como substituir os aparelhos eletrônicos por atividades lúdicas, e uma página para o responsável pela criança organizar a rotina, facilitando a gestão do tempo em cada uma das atividades dos filhos e em família.
+Pela página de contato, preenchendo o formulário com nome, e-mail e mensagem. Após o envio, o usuário recebe um e-mail de confirmação.
