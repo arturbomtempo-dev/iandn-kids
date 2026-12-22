@@ -3,7 +3,7 @@ function getPosts() {
 }
 
 function getPostById(postId) {
-    return apiRequest(`/posts/search/${postId}`).then((data) => data.Post);
+    return apiRequest(`/posts/${postId}`).then((data) => data.Post);
 }
 
 function createPost(post) {

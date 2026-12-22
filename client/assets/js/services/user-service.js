@@ -3,7 +3,7 @@ function getUsers() {
 }
 
 function getUserById(userId) {
-    return apiRequest(`/users/search/${userId}`).then((data) => data.User);
+    return apiRequest(`/users/${userId}`).then((data) => data.User);
 }
 
 function createUser(user) {

@@ -1,4 +1,8 @@
 window.addEventListener('load', () => {
+    if (typeof BlipChat === 'undefined') {
+        return;
+    }
+
     new BlipChat()
         .withAppKey('dGVjaGJ1ZGR5OjkyMmFhZDgzLWYzMzgtNGQzZS1iYzlhLThjMjZhMWM3YzgxOA==')
         .withButton({ color: '#FF6D28', icon: '' })
