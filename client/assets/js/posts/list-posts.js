@@ -34,7 +34,7 @@
         const card = event.target.closest('.card');
 
         if (card) {
-            window.location.href = `./detalhes-postagem.html?postId=${card.dataset.id}`;
+            window.location.href = `./post-details.html?postId=${card.dataset.id}`;
         }
     });
 

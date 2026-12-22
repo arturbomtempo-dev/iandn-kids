@@ -9,7 +9,7 @@
                 Desculpe, mas a postagem que você está procurando não existe ou foi excluída
                 recentemente.
             </p>
-            <a href="./postagens.html"><p id="back-link">Voltar para postagens</p></a>
+            <a href="./posts.html"><p id="back-link">Voltar para postagens</p></a>
         `;
     };
 
@@ -26,7 +26,7 @@
                 <p id="post-author">Por <span>${escapeHtml(post.author)}</span></p>
                 <div id="post-body">${paragraphs}</div>
                 <div id="more-posts">
-                    <a href="./postagens.html"><p id="see-more">Ver mais postagens</p></a>
+                    <a href="./posts.html"><p id="see-more">Ver mais postagens</p></a>
                 </div>
             </section>
         `;

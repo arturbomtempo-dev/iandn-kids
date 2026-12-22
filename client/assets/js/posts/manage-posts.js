@@ -17,7 +17,7 @@
                     <button type="button" class="delete-post" aria-label="Excluir postagem">
                         <i class="fa-regular fa-rectangle-xmark"></i>
                     </button>
-                    <a href="./editar-postagem.html" class="edit-post" aria-label="Editar postagem">
+                    <a href="./edit-post.html" class="edit-post" aria-label="Editar postagem">
                         <i class="fa-solid fa-pen"></i>
                     </a>
                 </div>

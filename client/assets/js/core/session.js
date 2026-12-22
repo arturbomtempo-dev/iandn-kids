@@ -1,7 +1,7 @@
 const SESSION_USER_KEY = 'userId';
 const EDIT_POST_KEY = 'editPostId';
-const LOGIN_PAGE = '../usuario/login.html';
-const PROFILE_PAGE = '../usuario/editar-informacoes.html';
+const LOGIN_PAGE = '../user/login.html';
+const PROFILE_PAGE = '../user/edit-profile.html';
 
 function getLoggedUserId() {
     return localStorage.getItem(SESSION_USER_KEY);

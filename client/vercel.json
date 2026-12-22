@@ -2,7 +2,7 @@
     "rewrites": [
         {
             "source": "/(.*)",
-            "destination": "/pages/erro404/erro404.html"
+            "destination": "/pages/not-found/not-found.html"
         }
     ]
 }

@@ -159,7 +159,7 @@ Every route except `/` requires the `Authorization: Bearer <SECRET_KEY>` header.
 
 The front-end is a set of **static pages** with no build step:
 
-- **`pages/`**: the pages of each area (`usuario`, `postagens`, `rotina`, `contato`, `sobre` and `erro404`), with `index.html` as the public home page. The folder names are in Portuguese because they are part of the URLs the user sees.
+- **`pages/`**: the pages of each area (`user`, `posts`, `routine`, `contact`, `about` and `not-found`), with `index.html` as the public home page.
 - **`assets/js/core/`**: the API client (`api-client.js`) and the session helpers (`session.js`).
 - **`assets/js/services/`**: one service per API resource, plus the email service.
 - **`assets/js/utils/`**: alerts, input masks, validators, password helpers, HTML escaping, the navigation menu and the chatbot.
@@ -247,12 +247,12 @@ Both projects are deployed on **Vercel**:
 │   ├── index.html                   # Public home page
 │   ├── vercel.json                  # Static hosting and 404 rewrite
 │   ├── pages/
-│   │   ├── usuario/                 # Sign-up, login, profile and password reset
-│   │   ├── postagens/               # Posts list, details, creation, editing and management
-│   │   ├── rotina/                  # Weekly routine, task creation and editing
-│   │   ├── contato/                 # Contact form
-│   │   ├── sobre/                   # About the team
-│   │   └── erro404/                 # Not found page
+│   │   ├── user/                    # Sign-up, login, profile and password reset
+│   │   ├── posts/                   # Posts list, details, creation, editing and management
+│   │   ├── routine/                 # Weekly routine, task creation and editing
+│   │   ├── contact/                 # Contact form
+│   │   ├── about/                   # About the team
+│   │   └── not-found/               # Not found page
 │   └── assets/
 │       ├── css/                     # Global stylesheet and one stylesheet per page
 │       ├── images/                  # Logo, illustrations and team photos

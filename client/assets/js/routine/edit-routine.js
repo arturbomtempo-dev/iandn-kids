@@ -30,7 +30,7 @@
 
             cell.className = 'add-task-cell';
             cell.innerHTML = `
-                <a href="./criar-tarefa.html">
+                <a href="./create-task.html">
                     <img src="../../assets/images/routine/add-button.png" alt="Adicionar tarefa" />
                 </a>
             `;
