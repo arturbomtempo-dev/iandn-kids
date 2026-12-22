@@ -4,8 +4,6 @@
 
 **[Artur Bomtempo Colen](https://github.com/arturbomtempo-dev)**
 
-**[Daniella Emily Cornelio da Silva](https://github.com/emilydaniella)**
-
 **[Davi Gonçalves Ayres Lanna](https://github.com/DaviLanna)**
 
 **[Julia Rodrigues Cronenberger](https://github.com/juliacronenberger)**

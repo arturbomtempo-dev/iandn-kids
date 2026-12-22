@@ -17,11 +17,11 @@ Este capítulo apresenta a organização do grupo, as ferramentas empregadas dur
 
 ## 5.2. Gestão do Projeto
 
-O grupo da I&N KIDS é composto por sete membros, distribuídos da seguinte forma:
+O grupo da I&N KIDS é composto por seis membros, distribuídos da seguinte forma:
 
 - **Scrum Master:** Julia Rodrigues Cronenberger
 - **Product Owner:** Artur Bomtempo Colen
-- **Desenvolvedores:** Artur Bomtempo Colen, Daniella Emily Cornelio da Silva, Davi Gonçalves Ayres Lanna, Leticia Paulinelli Costa Marini, Lucas Alves Berão e Pedro Henrique Félix dos Santos
+- **Desenvolvedores:** Artur Bomtempo Colen, Davi Gonçalves Ayres Lanna, Leticia Paulinelli Costa Marini, Lucas Alves Berão e Pedro Henrique Félix dos Santos
 
 O principal responsável pela documentação do projeto foi Artur Bomtempo. Além de escrever parte do conteúdo deste documento, ele foi responsável por receber e compilar as partes da documentação escritas por Julia Cronenberger, Pedro Félix e Letícia Paulinelli.
 
@@ -33,7 +33,7 @@ Para dividir as tarefas do projeto, o grupo utilizou a metodologia Kanban por me
 
 ## 5.3. Controle de Versão
 
-O projeto foi versionado no GitHub e dividido em diversas branches para organizar o código e o processo de desenvolvimento. Ao todo, havia nove branches: uma para cada um dos sete desenvolvedores, permitindo que realizassem suas tarefas separadamente e adicionassem recursos à aplicação sem afetar o projeto em produção; a branch `homologacao`, criada para consolidar as funcionalidades desenvolvidas e realizar os testes; e a branch `master`, responsável por armazenar o código do site em produção. A branch `master` só era alterada após a mesclagem dos novos recursos na branch de homologação e a realização dos devidos testes.
+O projeto foi versionado no GitHub e dividido em diversas branches para organizar o código e o processo de desenvolvimento. Havia uma branch para cada desenvolvedor, permitindo que realizassem suas tarefas separadamente e adicionassem recursos à aplicação sem afetar o projeto em produção; a branch `homologacao`, criada para consolidar as funcionalidades desenvolvidas e realizar os testes; e a branch `master`, responsável por armazenar o código do site em produção. A branch `master` só era alterada após a mesclagem dos novos recursos na branch de homologação e a realização dos devidos testes.
 
 Em relação aos commits, cada desenvolvedor incrementava os recursos em sua própria branch e, após a finalização, informava o Scrum Master e o Product Owner, que realizavam o merge na branch de homologação e os testes. Esse fluxo era seguido rigorosamente para evitar o risco de quebrar a aplicação em produção.
 
