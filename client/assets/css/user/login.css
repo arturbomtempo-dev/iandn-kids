@@ -1,0 +1,10 @@
+main #form-card form #forgot-password {
+    width: 100%;
+    font-size: 0.8em;
+    text-align: start;
+    color: #b46c00;
+}
+
+main #form-card form #forgot-password:hover {
+    text-decoration: underline;
+}

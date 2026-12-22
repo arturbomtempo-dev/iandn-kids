@@ -1,0 +1,150 @@
+main {
+    padding: 4vw;
+}
+
+main #about {
+    height: 70vh;
+    display: flex;
+    align-items: center;
+}
+
+main #about > div {
+    width: 100vw;
+}
+
+main #about-description {
+    font-size: 18px;
+    color: #828282;
+}
+
+main #about-image {
+    text-align: end;
+}
+
+main #about-image img {
+    width: 80%;
+}
+
+main #team {
+    margin-top: 6vh;
+}
+
+main #team-members {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+main #team-members .team-member {
+    width: 170px;
+}
+
+main #team-members .team-member img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+main #team-members .member-info {
+    margin-top: 2vh;
+    padding: 0.5em 0.7em;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    background-color: var(--white-color);
+}
+
+main #team-members .member-name {
+    margin: 0;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+main #team-members .member-name:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+main #team-members .member-role {
+    font-size: 14px;
+}
+
+footer {
+    margin-top: 7vh;
+}
+
+@media screen and (max-width: 1290px) {
+    main #team-members .team-member {
+        margin-bottom: 2vh;
+    }
+}
+
+@media screen and (max-width: 779px) {
+    main #about {
+        height: auto;
+        margin-top: 4vh;
+        margin-bottom: 10vh;
+        text-align: center;
+        flex-direction: column;
+    }
+
+    main #about-description {
+        margin: 0 4vw;
+        font-size: 16px;
+    }
+
+    main #about-image {
+        text-align: center;
+    }
+
+    main #about-image img {
+        width: 60%;
+        margin-top: 5vh;
+    }
+
+    main .section-title {
+        text-align: center;
+    }
+
+    main #team .section-title {
+        margin-bottom: 2vh;
+    }
+
+    main #team-members .team-member {
+        width: 150px;
+    }
+
+    main #team-members .team-member img {
+        height: 150px;
+    }
+}
+
+@media screen and (max-width: 529px) {
+    main #team-members .team-member {
+        margin-bottom: 5vh;
+    }
+}
+
+@media screen and (max-width: 504px) {
+    main #about {
+        margin-top: 6vh;
+    }
+
+    main #about-description {
+        font-size: 14px;
+    }
+
+    main #about-image img {
+        width: 80%;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    main #team-members .team-member {
+        width: 120px;
+    }
+
+    main #team-members .team-member img {
+        height: 120px;
+    }
+}

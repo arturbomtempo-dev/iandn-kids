@@ -1,0 +1,158 @@
+main #page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 4em 2em 2em 2em;
+}
+
+main #search-form {
+    display: flex;
+}
+
+main #page-header input {
+    width: 20vw;
+    margin-right: 1em;
+    padding: 0.7em 1em;
+    border-radius: 10px;
+    background-color: var(--white-color);
+    box-shadow: 0px 2px 2px rgba(0, 0, 0, 0.3);
+}
+
+main #posts {
+    display: grid;
+    margin-top: calc(2vh + 0.5rem);
+    grid-template-columns: repeat(4, 1fr);
+}
+
+main #posts .card {
+    width: 288px;
+    margin: 5vh auto 0 auto;
+    border: 1px solid #e8e7e7;
+    transition: ease all 0.5s;
+    cursor: pointer;
+}
+
+main #posts .card:hover {
+    background-color: var(--white-color);
+    transform: translateY(-10px);
+    box-shadow: 0px 2px 2px rgba(0, 0, 0, 0.3);
+}
+
+main #posts .card img {
+    width: 100%;
+    height: 192px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+main #posts .card .card-body {
+    padding: 1.2em 0.6em;
+}
+
+main #posts .card .card-title {
+    font-size: 20px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+main #posts .card .card-author {
+    margin-top: 2vh;
+    font-size: 16px;
+    font-weight: normal;
+    text-align: left;
+    color: #454545;
+}
+
+@media screen and (max-width: 1203px) {
+    main #posts {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    main #page-header input {
+        width: 25vw;
+    }
+}
+
+@media screen and (max-width: 931px) {
+    main #posts {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    main #page-header input {
+        width: 30vw;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    main #page-header input {
+        width: 40vw;
+    }
+}
+
+@media screen and (max-width: 608px) {
+    main #page-header {
+        flex-direction: column;
+    }
+
+    main #page-header input {
+        margin-right: 0;
+        font-size: 14px;
+        text-align: center;
+    }
+
+    main .page-title h2 {
+        font-size: 30px;
+    }
+
+    main #search-form {
+        flex-direction: column;
+        align-items: center;
+        width: 100vw;
+        margin: 2vh 0 4vh 0;
+    }
+
+    main #search-form button {
+        width: 20vw;
+        margin-top: 2vh;
+        font-size: 14px;
+    }
+
+    main #posts {
+        grid-template-columns: 1fr;
+    }
+
+    main #posts .card:first-child {
+        margin: 0 auto;
+    }
+}
+
+@media screen and (max-width: 547px) {
+    main #search-form input {
+        width: 50vw;
+    }
+
+    main #search-form button {
+        width: 25vw;
+    }
+}
+
+@media screen and (max-width: 451px) {
+    main #search-form input {
+        width: 60vw;
+    }
+
+    main #search-form button {
+        width: 30vw;
+    }
+}
+
+@media screen and (max-width: 378px) {
+    main #search-form input {
+        width: 65vw;
+    }
+
+    main #search-form button {
+        width: 35vw;
+    }
+}

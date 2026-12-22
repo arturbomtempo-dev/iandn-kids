@@ -1,0 +1,50 @@
+main table {
+    display: flex;
+    justify-content: space-around;
+    padding: 0 8px;
+    font-size: 1rem;
+    overflow-x: scroll;
+    scrollbar-width: thin;
+    scrollbar-color: var(--green-color) var(--white-color);
+}
+
+main table tr {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    padding: 10px 0;
+}
+
+main table tr * {
+    margin-bottom: 17px;
+}
+
+main table tr .time-column {
+    display: flex;
+    align-items: start;
+    width: 115px;
+}
+
+main table tr .weekday {
+    padding: 14px 24px;
+    background-color: var(--green-color);
+}
+
+main table tr th:not(.time-column),
+main table tr td:not(.time-column) {
+    width: 130px;
+    height: 55px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+main table tr .task-cell {
+    position: relative;
+    display: flex;
+    justify-content: start;
+    padding: 15px;
+    font-size: 0.7rem;
+    color: #828282;
+    border: solid 1px #e0e0e0;
+    background-color: var(--white-color);
+}

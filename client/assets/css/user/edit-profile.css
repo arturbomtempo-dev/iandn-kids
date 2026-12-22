@@ -1,0 +1,58 @@
+main #form-card {
+    padding: 7vh 6vw 4vh 6vw;
+}
+
+main #form-card form .button {
+    width: 60%;
+    font-size: 15px;
+}
+
+main #delete-account {
+    margin: 6vh 0 1rem 0;
+    font-size: 0.9em;
+    text-align: center;
+    text-transform: uppercase;
+    color: #c63637;
+    background: none;
+    cursor: pointer;
+}
+
+main #delete-account:hover {
+    text-decoration: underline;
+}
+
+@media screen and (max-width: 823px) {
+    main #form-card form .button {
+        font-size: 13px;
+    }
+
+    main #delete-account {
+        font-size: 0.8em;
+    }
+}
+
+@media screen and (max-width: 676px) {
+    main #delete-account {
+        font-size: 0.75em;
+    }
+}
+
+@media screen and (max-width: 452px) {
+    main #form-card #form-title {
+        font-size: 1.2em;
+    }
+
+    main #form-card form .button {
+        width: 70%;
+    }
+
+    main #delete-account {
+        font-size: 0.7em;
+    }
+}
+
+@media screen and (max-width: 384px) {
+    main #form-card form .button {
+        font-size: 12px;
+    }
+}

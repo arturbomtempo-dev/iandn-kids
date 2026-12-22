@@ -1,0 +1,87 @@
+main #page-title {
+    margin-top: 8vh;
+    text-align: center;
+}
+
+main #alert-container {
+    margin: 0 auto;
+}
+
+main table tr button {
+    background: none;
+}
+
+main table tr .task-cell .delete-task i {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    font-size: 18px;
+    color: #d80032;
+}
+
+@media only screen and (max-width: 1165px) {
+    main table {
+        font-size: 0.7rem;
+    }
+
+    main table tr {
+        gap: 10px;
+        padding: 8px 0;
+    }
+
+    main table tr .time-column {
+        width: 90px;
+    }
+
+    main table tr th:not(.time-column),
+    main table tr td:not(.time-column) {
+        width: 100px;
+        height: 40px;
+    }
+
+    main table tr .task-cell {
+        padding: 6px 3px;
+    }
+
+    main table tr .task-cell .delete-task i {
+        top: -5px;
+        right: -5px;
+        font-size: 16px;
+    }
+}
+
+@media only screen and (max-width: 893px) {
+    main table {
+        font-size: 0.6rem;
+    }
+
+    main table tr {
+        gap: 5px;
+        padding: 4px 20px;
+    }
+
+    main table tr .time-column {
+        width: 70px;
+    }
+
+    main table tr th:not(.time-column),
+    main table tr td:not(.time-column) {
+        width: 80px;
+        height: 40px;
+        padding: 15px 0;
+    }
+
+    main table tr td.task-cell {
+        padding: 8px 5px;
+    }
+
+    main table tr .task-cell .delete-task i {
+        font-size: 14px;
+    }
+}
+
+@media only screen and (max-width: 576px) {
+    main #alert-container {
+        margin: 0 4vw;
+    }
+}

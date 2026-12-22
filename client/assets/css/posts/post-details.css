@@ -1,0 +1,134 @@
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+main #post-title {
+    margin-top: 8vh;
+    text-align: center;
+}
+
+main #not-found-title {
+    margin: 8vh 0 2vh 0;
+    color: var(--orange-color);
+}
+
+main #not-found-text {
+    text-align: center;
+}
+
+main #back-link {
+    margin-top: 6vh;
+    font-size: 14px;
+    text-align: center;
+    text-transform: uppercase;
+    color: var(--orange-color);
+    cursor: pointer;
+}
+
+main #post-content {
+    display: flex;
+    flex-direction: column;
+    max-width: 50%;
+    min-height: 80vh;
+    margin-top: 7vh;
+}
+
+main #post-content img {
+    width: 100%;
+    object-fit: cover;
+}
+
+main #post-author {
+    margin: 8vh 0 4vh 0;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+main #post-author span {
+    color: var(--orange-color);
+}
+
+main #post-body {
+    word-break: break-word;
+    text-align: justify;
+}
+
+main #post-body p {
+    margin-bottom: 1em;
+}
+
+main #more-posts {
+    text-align: center;
+}
+
+main #see-more {
+    display: inline-flex;
+    margin-top: 10vh;
+    font-size: 0.9em;
+    text-align: center;
+    text-transform: uppercase;
+    color: var(--orange-color);
+    cursor: pointer;
+}
+
+main #see-more:hover,
+main #back-link:hover {
+    text-decoration: underline;
+}
+
+@media screen and (max-width: 1070px) {
+    main #post-title {
+        font-size: 26px;
+    }
+}
+
+@media screen and (max-width: 850px) {
+    main #post-title {
+        font-size: 24px;
+    }
+}
+
+@media screen and (max-width: 651px) {
+    main #post-content {
+        max-width: 60%;
+    }
+}
+
+@media screen and (max-width: 546px) {
+    main #post-title,
+    main #not-found-title {
+        font-size: 20px;
+    }
+
+    main #not-found-text {
+        margin: 0 4vw;
+        font-size: 14px;
+    }
+
+    main #back-link {
+        font-size: 12px;
+    }
+
+    main #post-author,
+    main #post-body {
+        font-size: 15px;
+    }
+}
+
+@media screen and (max-width: 441px) {
+    main #post-content {
+        max-width: 75%;
+    }
+
+    main #post-title {
+        margin: 8vh 4vw 0 4vw;
+    }
+}
+
+@media screen and (max-width: 322px) {
+    main #post-title {
+        font-size: 19px;
+    }
+}

@@ -1,0 +1,102 @@
+main #page-title {
+    margin: 8vh 0;
+    text-align: center;
+}
+
+main #posts-feedback {
+    color: var(--orange-color);
+    text-align: center;
+}
+
+main #posts {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+main #posts .card {
+    --bs-card-border-width: 0;
+    width: 18rem;
+    margin: 5vh auto 0 auto;
+}
+
+main #posts .card .card-img-top {
+    width: 288px;
+    height: 192px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+main #posts .card .card-title {
+    font-size: 20px;
+    font-weight: 300;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+main #posts .card .card-body {
+    padding: 1vh 0 1vh 0.5vw;
+    background-color: var(--bg-color);
+}
+
+main #posts .card .card-actions {
+    display: flex;
+    align-items: center;
+}
+
+main #posts .card .card-actions button {
+    line-height: 1;
+    background: none;
+    cursor: pointer;
+}
+
+main #posts .card .delete-post {
+    margin-right: 0.7vw;
+    font-size: 20px;
+    color: #c63637;
+}
+
+main #posts .card .edit-post {
+    color: #42ab49;
+}
+
+@media screen and (max-width: 1203px) {
+    main #posts {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media screen and (max-width: 931px) {
+    main #posts {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    main #posts .card .delete-post {
+        margin-right: 1vw;
+    }
+}
+
+@media screen and (max-width: 608px) {
+    main #posts {
+        grid-template-columns: 1fr;
+    }
+
+    main #posts .card:first-child {
+        margin: 0 auto;
+    }
+
+    main #posts .card .delete-post {
+        margin-right: 3vw;
+        font-size: 26px;
+    }
+
+    main #posts .card .edit-post {
+        font-size: 20px;
+    }
+}
+
+@media screen and (max-width: 315px) {
+    main #posts .card .card-img-top {
+        width: 270px;
+    }
+}

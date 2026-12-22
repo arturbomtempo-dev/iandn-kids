@@ -1,0 +1,22 @@
+main #form-container .button {
+    font-size: 15px;
+}
+
+@media screen and (max-width: 557px) {
+    main #form-container .button {
+        width: 40%;
+    }
+}
+
+@media screen and (max-width: 477px) {
+    main #form-container .button {
+        width: 45%;
+        font-size: 13px;
+    }
+}
+
+@media screen and (max-width: 354px) {
+    main #form-container .button {
+        width: 55%;
+    }
+}

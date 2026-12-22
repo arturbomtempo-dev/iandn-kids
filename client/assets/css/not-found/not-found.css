@@ -1,0 +1,9 @@
+main {
+    text-align: center;
+}
+
+main h2 {
+    margin-top: 10vh;
+    font-weight: bold;
+    color: var(--orange-color);
+}

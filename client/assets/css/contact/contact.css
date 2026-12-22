@@ -1,0 +1,107 @@
+main {
+    margin: 8vh 0;
+    display: flex;
+    justify-content: center;
+}
+
+main #contact-info {
+    display: flex;
+    flex-direction: column;
+    margin-right: 5vw;
+    padding: 6vh 10vw;
+}
+
+main #contact-info p {
+    margin-bottom: 2px;
+    color: #acabab;
+}
+
+main #contact-info .social-icons {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+main #contact-info .social-icons i {
+    width: 20px;
+    margin: 0 0.5vw;
+    color: #828282;
+    transition: ease all 0.5s;
+}
+
+main #contact-info .social-icons i:hover {
+    color: var(--black-color);
+}
+
+main #form-card {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    width: 600px;
+    padding: 40px 60px;
+    border-radius: 7px;
+    background-color: var(--yellow-color);
+}
+
+main #form-card #form-title {
+    margin-bottom: 40px;
+    font-size: 30px;
+    text-align: center;
+}
+
+main #form-card form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+main #form-card input,
+main #form-card textarea {
+    width: 80%;
+    margin-bottom: 20px;
+    padding: 10px 10px 10px 15px;
+    border: none;
+    border-radius: 10px;
+    color: #565656;
+    background-color: #f4f2ee;
+    box-shadow: 0px 1px 1px;
+}
+
+main #form-card textarea {
+    resize: none;
+}
+
+@media (max-width: 1200px) {
+    main #form-card {
+        width: 80%;
+        padding: 20px 30px;
+    }
+
+    main #form-card input,
+    main #form-card textarea {
+        width: 90%;
+    }
+}
+
+@media (max-width: 992px) {
+    main #form-card {
+        width: 90%;
+    }
+
+    main #form-card input,
+    main #form-card textarea {
+        width: 95%;
+    }
+}
+
+@media (max-width: 768px) {
+    main {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    main #contact-info {
+        align-items: center;
+        text-align: center;
+    }
+}
