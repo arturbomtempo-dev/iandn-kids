@@ -10,7 +10,7 @@ The project was developed in **2024/1** as the **Interdisciplinary Work I** of t
 
 ![Status](https://img.shields.io/badge/Status-Complete-2ea44f?style=for-the-badge)
 ![Course](https://img.shields.io/badge/PUC_Minas-Interdisciplinary_Work_I-007ec6?style=for-the-badge)
-[![License](https://img.shields.io/badge/Code-BSD_3--Clause-007ec6?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](./LICENSE.md)
+[![License](https://img.shields.io/badge/Code-MIT-007ec6?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](./LICENSE.md)
 [![Docs license](https://img.shields.io/badge/Docs-CC_BY_4.0-007ec6?style=for-the-badge&logo=creativecommons&logoColor=white)](./docs/LICENSE.md)
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -239,7 +239,7 @@ Both projects are deployed on **Vercel**:
 ```
 .
 ├── CITATION.cff                     # Metadata to cite this software
-├── LICENSE.md                       # BSD 3-Clause license for the source code
+├── LICENSE.md                       # MIT license for the front-end and the rest of the repository
 ├── .prettierrc                      # Code formatting rules
 ├── docs/                            # Chapters, diagrams, images and the CC BY 4.0 license
 │
@@ -264,6 +264,7 @@ Both projects are deployed on **Vercel**:
 │
 └── server/                          # Back-end (Express and TypeScript)
     ├── .env.example                 # Environment variables template
+    ├── LICENSE.md                   # MIT license for the back-end (Artur Bomtempo Colen)
     ├── package.json
     ├── tsconfig.json
     ├── vercel.json                  # Serverless deployment on Vercel
@@ -362,4 +363,9 @@ I&N Kids started as the first interdisciplinary project of the Computer Science 
 
 ## 📄 License
 
-The source code is distributed under the **[BSD 3-Clause License](./LICENSE.md)**. The back-end in [`server`](./server) was developed exclusively by **Artur Bomtempo Colen**, who is its sole author and copyright holder. The documentation, diagrams and images in [`docs`](./docs) are licensed under **[CC BY 4.0](./docs/LICENSE.md)**.
+The source code is distributed under the **MIT License**, with two copyright notices:
+
+- **Front-end and the rest of the repository:** [`LICENSE.md`](./LICENSE.md), held by the whole team that built the project.
+- **Back-end:** [`server/LICENSE.md`](./server/LICENSE.md), held exclusively by **Artur Bomtempo Colen**, who developed the API alone.
+
+The documentation, diagrams and images in [`docs`](./docs) are licensed under **[CC BY 4.0](./docs/LICENSE.md)**.

@@ -34,4 +34,4 @@ This directory holds the I&N Kids project documentation, organized in chapters: 
 
 ## License
 
-The documentation, diagrams and images in this directory are licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](LICENSE.md). The source code of the project is licensed under the [BSD 3-Clause License](../LICENSE.md).
+The documentation, diagrams and images in this directory are licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](LICENSE.md). The source code of the project is licensed under the [MIT License](../LICENSE.md), with the back-end under its own [MIT License](../server/LICENSE.md).

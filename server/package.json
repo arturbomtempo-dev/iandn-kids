@@ -4,7 +4,7 @@
     "description": "REST API for the I&N Kids platform.",
     "main": "dist/server.js",
     "author": "Artur Bomtempo Colen",
-    "license": "BSD-3-Clause",
+    "license": "MIT",
     "keywords": [],
     "engines": {
         "node": ">=20"

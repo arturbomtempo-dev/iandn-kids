@@ -1,20 +1,47 @@
-cff-version: 1.0.0
-message: Please cite this software using these metadata.
-title: I&N Kids
+cff-version: 1.2.0
+message: If you use this software, please cite it using the metadata from this file.
+type: software
+title: "I&N Kids: Screen Time Balance Platform for Families"
+abstract: >-
+    I&N Kids is a web platform that helps parents and caregivers reduce the time children spend in
+    front of screens. It gathers tips and playful activities shared by parents and early childhood
+    professionals and gives each family a weekly routine planner. It is built with a static HTML,
+    CSS and JavaScript client and an Express and TypeScript REST API on top of MongoDB.
 authors:
-    - family-names: Bomtempo Colen
-      given-names: Artur
-    - family-names: Rodrigues Cronenberger
-      given-names: Julia
-    - family-names: Félix dos Santos
-      given-names: Pedro Henrique
+    - given-names: Artur
+      family-names: Bomtempo Colen
+      affiliation: Pontifícia Universidade Católica de Minas Gerais
+    - given-names: Davi
+      family-names: Gonçalves Ayres Lanna
+      affiliation: Pontifícia Universidade Católica de Minas Gerais
+    - given-names: Julia
+      family-names: Rodrigues Cronenberger
+      affiliation: Pontifícia Universidade Católica de Minas Gerais
+    - given-names: Leticia
+      family-names: Paulinelli Costa Marini
+      affiliation: Pontifícia Universidade Católica de Minas Gerais
+    - given-names: Lucas
+      family-names: Alves Berão
+      affiliation: Pontifícia Universidade Católica de Minas Gerais
+    - given-names: Pedro Henrique
+      family-names: Félix dos Santos
+      affiliation: Pontifícia Universidade Católica de Minas Gerais
+    - given-names: Gustavo Henrique
+      family-names: Borges Martins
+      affiliation: Pontifícia Universidade Católica de Minas Gerais
+    - given-names: Wesley
+      family-names: Dias Maciel
+      affiliation: Pontifícia Universidade Católica de Minas Gerais
 keywords:
-    - educação
-    - desenvolvimento
-    - pedagogia
-    - programação
-    - crianças
-repository-code: https://github.com/ICEI-PUC-Minas-PPLCC-TI/ti-1-ppl-cc-m-20241-3-i-n-kids
-license: CC BY-ND 4.0
+    - screen time
+    - children
+    - parenting
+    - family routine
+    - education
+    - front-end
+    - Express
+    - MongoDB
+repository-code: https://github.com/arturbomtempo-dev/iandn-kids
+license: MIT
 version: 1.0.0
 date-released: 2024-06-30
