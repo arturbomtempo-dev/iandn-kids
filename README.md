@@ -60,6 +60,7 @@ The project was developed in **2024/1** as the **Interdisciplinary Work I** of t
 - **Presentation video:** [Watch on YouTube](https://www.youtube.com/watch?v=yJhFq_B2A1A), with the problem the team tackled and the proposed solution.
 - **Project documentation:** [documentation directory](./docs/README.md), with the problem, the Design Thinking process, the requirements, the interface design, the methodology and the solution.
 - **Interactive prototype:** [Figma prototype](https://www.figma.com/proto/Guq0tgZuSuHLZxZ9ACfE05/I%26N-Kids?node-id=1262-1052&t=W9xAbecl2j5p8EZY-0&scaling=min-zoom&content-scaling=fixed&page-id=1262%3A150&starting-point-node-id=1262%3A1052&show-proto-sidebar=1) and [wireframes](https://www.figma.com/file/VYJuUgPqb4IjK8J1MbaY9Y/I%26N-Kids---Wireframe?type=design&node-id=0%3A1&mode=design&t=gQdlTpqRGvfZo1w2-1).
+- **Contributing:** [contribution guide](./CONTRIBUTING.md), with the branching model, commit rules and review process.
 - **Citation:** [`CITATION.cff`](./CITATION.cff), with the metadata to cite this software.
 
 ---
@@ -239,6 +240,7 @@ Both projects are deployed on **Vercel**:
 ```
 .
 ├── CITATION.cff                     # Metadata to cite this software
+├── CONTRIBUTING.md                  # Contribution guide (branching, commits, pull requests)
 ├── LICENSE.md                       # MIT license for the front-end and the rest of the repository
 ├── .prettierrc                      # Code formatting rules
 ├── docs/                            # Chapters, diagrams, images and the CC BY 4.0 license
@@ -339,7 +341,7 @@ The screenshots below were taken with the platform running locally and populated
 - **Back-end:** [Express](https://expressjs.com/), [Mongoose](https://mongoosejs.com/docs/) and [Zod](https://zod.dev/)
 - **Deployment:** [Vercel](https://vercel.com/docs)
 - **Project documentation:** the [documentation directory](./docs/README.md), with the bibliographic references used to define the problem
-- **Style guide:** [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
+- **Style guide:** [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) and the [contribution guide](./CONTRIBUTING.md)
 
 ---
 
@@ -375,7 +377,7 @@ Contributions are welcome. The short version:
 4. Push the branch (`git push origin feat/my-feature`).
 5. Open a **Pull Request**.
 
-Before opening it, run `npx prettier --check client server` in the repository root and `npm run typecheck` in `server`.
+Before opening it, run `npx prettier --check client server` in the repository root and `npm run typecheck` in `server`. Branch naming, commit rules and the review process are described in [`CONTRIBUTING.md`](./CONTRIBUTING.md).
 
 ---
 
